@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Completo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<h2>Formulario de Registro</h2>
+
+<form action="procesar.php" method="POST">
+
+    <!-- Texto -->
+    Nombre: <input type="text" name="nombre"><br><br>
+
+    <!-- Email -->
+    Email: <input type="email" name="email"><br><br>
+
+    <!-- Password -->
+    Contraseña: <input type="password" name="password"><br><br>
+
+    <!-- Número -->
+    Edad: <input type="number" name="edad"><br><br>
+
+    <!-- Fecha -->
+    Fecha de nacimiento: <input type="date" name="fecha"><br><br>
+
+    <!-- Hora -->
+    Hora: <input type="time" name="hora"><br><br>
+
+    <!-- Color -->
+    Color favorito: <input type="color" name="color"><br><br>
+
+    <!-- Rango -->
+    Nivel de satisfacción: <input type="range" name="rango" min="0" max="10"><br><br>
+
+    <!-- Teléfono -->
+    Teléfono: <input type="tel" name="telefono"><br><br>
+
+    <!-- URL -->
+    Sitio web: <input type="url" name="web"><br><br>
+
+    <!-- Radio -->
+    Género:
+    <input type="radio" name="genero" value="Masculino"> Masculino
+    <input type="radio" name="genero" value="Femenino"> Femenino<br><br>
+
+    <!-- Checkbox -->
+    Intereses:
+    <input type="checkbox" name="intereses[]" value="Programación"> Programación
+    <input type="checkbox" name="intereses[]" value="Redes"> Redes
+    <input type="checkbox" name="intereses[]" value="Diseño"> Diseño<br><br>
+
+    <!-- Select -->
+    Carrera:
+    <select name="carrera">
+        <option value="Sistemas">Sistemas</option>
+        <option value="Industrial">Industrial</option>
+        <option value="Electrónica">Electrónica</option>
+    </select><br><br>
+
+    <!-- Textarea -->
+    Comentarios:<br>
+    <textarea name="comentarios"></textarea><br><br>
+
+    <!-- Archivo -->
+    Subir archivo: <input type="file" name="archivo"><br><br>
+
+    <!-- Botones -->
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpiar">
+
+</form>
+
+</body>
+</html>
